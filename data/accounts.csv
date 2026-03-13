@@ -1,0 +1,26 @@
+account_id,account_name,industry,csm_owner,contract_value,contract_start,contract_end,auto_renewal,last_qbr_date,exec_sponsor_engaged,headcount_change_pct,support_sentiment,invoices_overdue
+A001,Nexora Solutions,Insurance,Maria Lopez,85000,2023-09-15,2026-03-25,yes,2026-01-10,yes,5,positive,0
+A002,Bridgepoint BPO,Finance,Jose Reyes,120000,2023-06-01,2026-04-01,no,2025-10-05,no,-18,negative,2
+A003,Vantage Care,Healthcare,Maria Lopez,45000,2023-07-20,2026-07-20,yes,2026-02-14,yes,2,neutral,0
+A004,Orion Outsourcing,Retail,Carlos Diaz,60000,2023-05-10,2026-03-20,no,2025-08-20,no,-30,negative,3
+A005,Summit Contact,Telecom,Jose Reyes,95000,2024-01-30,2027-01-30,yes,2026-01-28,yes,10,positive,0
+A006,Clearpath Services,Insurance,Carlos Diaz,30000,2023-08-22,2026-05-22,no,2025-07-15,no,-5,negative,1
+A007,Pinnacle BPO,Finance,Maria Lopez,150000,2024-03-14,2027-03-14,yes,2026-02-20,yes,15,positive,0
+A008,Redwood Operations,Healthcare,Jose Reyes,72000,2023-06-28,2026-06-28,no,2025-11-10,yes,0,neutral,1
+A009,Atlas Customer Co,Retail,Carlos Diaz,40000,2023-05-05,2026-03-18,no,2025-06-01,no,-40,negative,4
+A010,Meridian Services,Telecom,Maria Lopez,110000,2024-11-19,2027-11-19,yes,2026-02-05,yes,8,positive,0
+A011,BlueWave Analytics,Finance,Sofia Navarro,98000,2024-02-10,2026-04-10,no,2025-12-15,yes,-12,negative,2
+A012,Crestline Medical,Healthcare,Sofia Navarro,135000,2023-11-01,2026-03-28,yes,2026-02-28,yes,3,positive,0
+A013,Irongate Logistics,Retail,Diego Herrera,54000,2024-04-18,2026-05-18,no,2025-09-22,no,-25,negative,3
+A014,Solaris Staffing,Telecom,Diego Herrera,76000,2024-07-07,2026-07-07,yes,2026-01-30,yes,6,positive,0
+A015,Cascade Financial,Finance,Maria Lopez,200000,2024-01-15,2026-04-15,yes,2026-02-01,yes,20,positive,0
+A016,Hartwell Insurance,Insurance,Jose Reyes,88000,2023-10-03,2026-03-22,no,2025-08-11,no,-8,neutral,1
+A017,Vertex Support Co,Retail,Carlos Diaz,47000,2024-05-20,2026-05-20,no,2025-07-04,no,-35,negative,3
+A018,Keystone BPO,Healthcare,Sofia Navarro,115000,2024-03-09,2027-03-09,yes,2026-02-10,yes,12,positive,0
+A019,Dawnridge Telecom,Telecom,Diego Herrera,63000,2023-12-01,2026-03-15,no,2025-10-20,no,-22,negative,2
+A020,Luminary Partners,Finance,Maria Lopez,175000,2024-06-22,2027-06-22,yes,2026-01-15,yes,18,positive,0
+A021,Oakbridge Retail,Retail,Jose Reyes,52000,2023-09-14,2026-04-14,no,2025-05-30,no,-42,negative,4
+A022,Prism Healthcare,Healthcare,Carlos Diaz,91000,2024-08-05,2026-08-05,yes,2026-02-25,yes,4,neutral,0
+A023,Falcon Outsourcing,Insurance,Sofia Navarro,68000,2024-01-28,2026-03-28,no,2025-11-02,no,-14,negative,1
+A024,Cornerstone CS,Telecom,Diego Herrera,83000,2024-09-10,2027-09-10,yes,2026-02-18,yes,9,positive,0
+A025,Nighthawk Services,Finance,Maria Lopez,142000,2023-07-17,2026-04-17,no,2025-04-10,no,-50,negative,5
